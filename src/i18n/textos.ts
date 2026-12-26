@@ -170,7 +170,7 @@ export const textos = {
       itens: [
         { quando: '2026', tipo: 'Ensino', titulo: 'Professor de inglês · Pré-vestibular UERJ-ZO', texto: 'Aulas de inglês para estudantes que se preparam para o vestibular, no pré-vestibular da UERJ Zona Oeste.' },
         { quando: '2026', tipo: 'Certificação', titulo: 'Inglês B2 · Cambridge Linguaskill', texto: 'Certificação internacional com média 169 na escala Cambridge e nível B2 em compreensão oral, leitura, fala e escrita.' },
-        { quando: '2026 – 2029', tipo: 'Formação', titulo: 'Gestão de TI · UVA', texto: 'Curso superior de tecnologia em Gestão de Projetos de TI na Universidade Veiga de Almeida.' },
+        { quando: '2026 – 2028', tipo: 'Formação', titulo: 'Gestão de TI · UVA', texto: 'Curso superior de tecnologia em Gestão de Projetos de TI na Universidade Veiga de Almeida.' },
         { quando: '2025 – atual', tipo: 'Liderança', titulo: 'Presidente do Diretório Acadêmico de Computação · UERJ-ZO', texto: 'Represento os estudantes de Computação nos conselhos do Departamento de Computação e da Faculdade de Ciências Exatas e Engenharias, e organizo oficinas e palestras de tecnologia.' },
         { quando: '2025 – 2026', tipo: 'Extensão', titulo: 'Projeto de extensão Vem Pra Cota · UERJ', texto: 'Participação na 1ª edição (2025) e na 2ª edição (2026), com trabalho de campo como representante da Zona Oeste.' },
         { quando: '2025 – 2029', tipo: 'Formação', titulo: 'Ciência da Computação · UERJ', texto: 'Bacharelado na Universidade do Estado do Rio de Janeiro, unidade Zona Oeste.' },
@@ -328,7 +328,7 @@ export const textos = {
       itens: [
         { quando: '2026', tipo: 'Teaching', titulo: 'English teacher · UERJ-ZO college-prep course', texto: 'English classes for students preparing for university entrance exams at UERJ West Zone.' },
         { quando: '2026', tipo: 'Certification', titulo: 'English B2 · Cambridge Linguaskill', texto: 'International certification with an average of 169 on the Cambridge English Scale and B2 in listening, reading, speaking and writing.' },
-        { quando: '2026 – 2029', tipo: 'Education', titulo: 'IT Management · UVA', texto: 'Associate degree in IT Project Management at Universidade Veiga de Almeida.' },
+        { quando: '2026 – 2028', tipo: 'Education', titulo: 'IT Management · UVA', texto: 'Associate degree in IT Project Management at Universidade Veiga de Almeida.' },
         { quando: '2025 – present', tipo: 'Leadership', titulo: 'President of the Computer Science Student Council · UERJ-ZO', texto: 'Represent Computer Science students on the Computer Science Department and School of Exact Sciences and Engineering councils, and organize tech workshops and talks.' },
         { quando: '2025 – 2026', tipo: 'Outreach', titulo: 'Vem Pra Cota outreach program · UERJ', texto: 'Took part in the 1st edition (2025) and the 2nd edition (2026), doing fieldwork as the West Zone representative.' },
         { quando: '2025 – 2029', tipo: 'Education', titulo: 'Computer Science · UERJ', texto: "Bachelor's degree at Rio de Janeiro State University, West Zone campus." },
