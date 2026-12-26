@@ -92,7 +92,7 @@ const nome = 'GIORGIO BAZET';
     animation: aparecer 0.6s 1.7s var(--ease) forwards;
   }
   .intro__nome {
-    font-size: clamp(2.4rem, 9vw, 6.2rem);
+    font-size: clamp(2.4rem, 8vw, 5.2rem);
     letter-spacing: 0.04em;
     font-weight: 700;
     line-height: 1;
@@ -183,6 +183,8 @@ const nome = 'GIORGIO BAZET';
     };
 
     intro.querySelectorAll('[data-entrar]').forEach((b) => b.addEventListener('click', sair));
+    // Entra sozinho depois que a animação termina.
+    setTimeout(sair, 4000);
     document.addEventListener('keydown', function tecla(e) {
       if (e.key === 'Escape' || (e.key === 'Enter' && document.activeElement === document.body)) {
         sair();

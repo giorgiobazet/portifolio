@@ -30,7 +30,7 @@ export const stack = [
       { nome: 'TypeScript', sigla: 'TS', usa: ['TypeScript'], pt: 'Tipagem estática para código mais seguro e fácil de manter.', en: 'Static typing for safer, easier-to-maintain code.' },
       { nome: 'HTML & CSS', sigla: '</>', usa: ['HTML', 'CSS'], pt: 'Layouts responsivos e acessíveis, sem depender de framework.', en: 'Responsive, accessible layouts, no framework required.' },
       { nome: 'React', sigla: 'Re', usa: ['React', 'Next.js'], pt: 'Interfaces com componentes, Next.js e animações.', en: 'Component-based interfaces, Next.js and animation.' },
-      { nome: 'Angular', sigla: 'Ng', usa: [], pt: 'Desenvolvimento front-end e manutenção de sistemas legados.', en: 'Front-end development and legacy system maintenance.' },
+      { nome: 'Angular', sigla: 'Ng', usa: [], pt: 'Desenvolvimento front-end com componentes e TypeScript.', en: 'Component-based front-end development with TypeScript.' },
       { nome: 'Tailwind CSS', sigla: 'Tw', usa: ['Tailwind CSS'], pt: 'Estilização rápida e consistente.', en: 'Fast, consistent styling.' },
     ],
   },
@@ -152,7 +152,7 @@ export const textos = {
       bio: [
         'Estudo Ciência da Computação na UERJ e Gestão de TI na UVA. Antes de escrever código, procuro entender o problema por inteiro. Depois, entrego a solução mais simples que resolve de verdade.',
         'No front-end, trabalho com HTML, CSS, JavaScript, TypeScript, React e Angular. No back-end e na base da computação, com Python, C, C++ e SQL. Hoje meu foco é aprofundar Python em automação e dados e seguir evoluindo em segurança da informação e inteligência artificial.',
-        'Ensinar sempre fez parte do caminho: concluí o ensino médio em Formação de Professores, presidi o Diretório Acadêmico de Computação da UERJ e, em 2026, dou aulas de inglês no pré-vestibular da UERJ Zona Oeste.',
+        'Ensinar sempre fez parte do caminho: concluí o ensino médio em Formação de Professores, presido o Diretório Acadêmico de Computação da UERJ Zona Oeste e, em 2026, dou aulas de inglês no pré-vestibular da UERJ Zona Oeste.',
       ],
       numeros: [
         { valor: '90+', rotulo: 'programas em C' },
@@ -171,7 +171,7 @@ export const textos = {
         { quando: '2026', tipo: 'Ensino', titulo: 'Professor de inglês · Pré-vestibular UERJ-ZO', texto: 'Aulas de inglês para estudantes que se preparam para o vestibular, no pré-vestibular da UERJ Zona Oeste.' },
         { quando: '2026', tipo: 'Certificação', titulo: 'Inglês B2 · Cambridge Linguaskill', texto: 'Certificação internacional com média 169 na escala Cambridge e nível B2 em compreensão oral, leitura, fala e escrita.' },
         { quando: '2026 – 2029', tipo: 'Formação', titulo: 'Gestão de TI · UVA', texto: 'Curso superior de tecnologia em Gestão de Projetos de TI na Universidade Veiga de Almeida.' },
-        { quando: '2025 – 2026', tipo: 'Liderança', titulo: 'Presidente do Diretório Acadêmico de Computação · UERJ-ZO', texto: 'Representei os estudantes de Computação nos conselhos do Departamento de Computação e da Faculdade de Ciências Exatas e Engenharias, e organizei oficinas e palestras de tecnologia.' },
+        { quando: '2025 – atual', tipo: 'Liderança', titulo: 'Presidente do Diretório Acadêmico de Computação · UERJ-ZO', texto: 'Represento os estudantes de Computação nos conselhos do Departamento de Computação e da Faculdade de Ciências Exatas e Engenharias, e organizo oficinas e palestras de tecnologia.' },
         { quando: '2025 – 2026', tipo: 'Extensão', titulo: 'Projeto de extensão Vem Pra Cota · UERJ', texto: 'Participação na 1ª edição (2025) e na 2ª edição (2026), com trabalho de campo como representante da Zona Oeste.' },
         { quando: '2025 – 2029', tipo: 'Formação', titulo: 'Ciência da Computação · UERJ', texto: 'Bacharelado na Universidade do Estado do Rio de Janeiro, unidade Zona Oeste.' },
         { quando: '2025', tipo: 'Certificação', titulo: 'Curso de inglês · CNA', texto: 'Curso completo de inglês, concluído em dezembro de 2025.' },
@@ -310,7 +310,7 @@ export const textos = {
       bio: [
         "I study Computer Science at UERJ and IT Management at UVA. Before writing any code, I make sure I understand the whole problem. Then I ship the simplest solution that actually solves it.",
         "On the front end, I work with HTML, CSS, JavaScript, TypeScript, React and Angular. On the back end and computing fundamentals, with Python, C, C++ and SQL. Right now I'm going deeper into Python for automation and data, and growing in information security and artificial intelligence.",
-        "Teaching has always been part of the path: I finished a teacher-training high school program, served as president of UERJ's Computer Science Student Council and, in 2026, I teach English at UERJ West Zone's college-prep course.",
+        "Teaching has always been part of the path: I finished a teacher-training high school program, am president of UERJ West Zone's Computer Science Student Council and, in 2026, I teach English at UERJ West Zone's college-prep course.",
       ],
       numeros: [
         { valor: '90+', rotulo: 'programs in C' },
@@ -329,7 +329,7 @@ export const textos = {
         { quando: '2026', tipo: 'Teaching', titulo: 'English teacher · UERJ-ZO college-prep course', texto: 'English classes for students preparing for university entrance exams at UERJ West Zone.' },
         { quando: '2026', tipo: 'Certification', titulo: 'English B2 · Cambridge Linguaskill', texto: 'International certification with an average of 169 on the Cambridge English Scale and B2 in listening, reading, speaking and writing.' },
         { quando: '2026 – 2029', tipo: 'Education', titulo: 'IT Management · UVA', texto: 'Associate degree in IT Project Management at Universidade Veiga de Almeida.' },
-        { quando: '2025 – 2026', tipo: 'Leadership', titulo: 'President of the Computer Science Student Council · UERJ-ZO', texto: 'Represented Computer Science students on the Computer Science Department and School of Exact Sciences and Engineering councils, and organized tech workshops and talks.' },
+        { quando: '2025 – present', tipo: 'Leadership', titulo: 'President of the Computer Science Student Council · UERJ-ZO', texto: 'Represent Computer Science students on the Computer Science Department and School of Exact Sciences and Engineering councils, and organize tech workshops and talks.' },
         { quando: '2025 – 2026', tipo: 'Outreach', titulo: 'Vem Pra Cota outreach program · UERJ', texto: 'Took part in the 1st edition (2025) and the 2nd edition (2026), doing fieldwork as the West Zone representative.' },
         { quando: '2025 – 2029', tipo: 'Education', titulo: 'Computer Science · UERJ', texto: "Bachelor's degree at Rio de Janeiro State University, West Zone campus." },
         { quando: '2025', tipo: 'Certification', titulo: 'English course · CNA', texto: 'Full English course, completed in December 2025.' },
